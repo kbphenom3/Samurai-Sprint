@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Racing/Scenes/Boot.unity
+    guid: 2d0c880f9243acb4db4b6fefc99ba04d
+  - enabled: 1
+    path: Assets/Racing/Scenes/MainMenu.unity
+    guid: 5c242d62ecb4f704ab7d86abb2486241
+  - enabled: 1
+    path: Assets/Racing/Scenes/Track1.unity
+    guid: 6ff3fc989ea1346408e56625ec646def
+  - enabled: 1
+    path: Assets/Racing/Scenes/Track2.unity
+    guid: 0a0b18ba2644aca4cab9d1a3658182c5
+  - enabled: 1
+    path: Assets/Racing/Scenes/Track3.unity
+    guid: 4a2f214bc84cefc42a47b38050385c66
+  - enabled: 1
+    path: Assets/Racing/Scenes/Track4.unity
+    guid: 01a6a03bb5303ea4d95d26a9c628a96a
+  - enabled: 1
+    path: Assets/Racing/Scenes/Results.unity
+    guid: e7bd2b51bd61f3c479831dd9cfe876a9
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
