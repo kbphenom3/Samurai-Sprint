@@ -1,0 +1,6 @@
+<!-- Keep everything the game reads by reflection (MVC vehicle settings, engine data) in IL2CPP / WebGL builds. -->
+<linker>
+  <assembly fullname="MVC" preserve="all"/>
+  <assembly fullname="MVC.Internal" preserve="all"/>
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+</linker>
